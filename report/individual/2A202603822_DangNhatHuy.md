@@ -4,7 +4,7 @@
 
 - Họ và tên: Đặng Nhật Huy
 - MSSV: 2A202603822
-- Link repo và commit code đã chạy: [điền link/commit sau khi commit — log trong `lab/results/` phải chạy lại trên commit này]
+- Link repo và commit code đã chạy: commit `731bc10` (code và log trong `lab/results/` chạy trên đúng code của commit này); link repo: [điền link repo sau khi push]
 - Python 3.14.8, pytest 9.2.0, Windows 10. Cài `python -m pip install -r lab/config/requirements.txt`; chạy các lệnh trong `docs/SUBMISSION.md`.
 
 ## Thiết kế CP1–CP3
