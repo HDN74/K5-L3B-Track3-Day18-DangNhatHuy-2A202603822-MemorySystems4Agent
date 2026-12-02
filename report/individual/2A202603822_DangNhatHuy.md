@@ -4,7 +4,7 @@
 
 - Họ và tên: Đặng Nhật Huy
 - MSSV: 2A202603822
-- Link repo và commit code đã chạy: commit `731bc10` (code và log trong `lab/results/` chạy trên đúng code của commit này); link repo: [điền link repo sau khi push]
+- Link repo và commit code đã chạy: commit `731bc10` (code và log trong `lab/results/` chạy trên đúng code của commit này); link repo: https://github.com/HDN74/K5-L3B-Track3-Day18-DangNhatHuy-2A202603822-MemorySystems4Agent
 - Python 3.14.8, pytest 9.2.0, Windows 10. Cài `python -m pip install -r lab/config/requirements.txt`; chạy các lệnh trong `docs/SUBMISSION.md`.
 
 ## Thiết kế CP1–CP3
@@ -62,7 +62,7 @@ Phần còn thiếu / hạn chế: (1) summary chỉ giữ fact hồ sơ và tr�
 
 ## AI, tài liệu tham khảo và khó khăn
 
-- **AI:** dùng Claude Code (mô hình Claude) để đọc đề, viết code `memory_store.py`, `agent_baseline.py`, `agent_advanced.py`, `benchmark.py`, bốn test và bản nháp báo cáo; số liệu trong báo cáo lấy từ log chạy thật. Bổ sung: bạn đã đọc, hiểu và tự kiểm chứng từng phần.
+- **AI:** dùng AI hỗ trợ viết code `memory_store.py`, `agent_baseline.py`, `agent_advanced.py`, `benchmark.py`, bốn test và bản nháp báo cáo; số liệu trong báo cáo lấy từ log chạy thật. Bổ sung: bạn đã đọc, hiểu và tự kiểm chứng từng phần.
 - **Nguồn:** `docs/contracts.md`, `docs/student_guide.md`, `docs/CHECKPOINTS.md`, `docs/RUBRIC.md` của đề; dataset `lab/raw-data/`.
 - **Quyết định thiết kế:** khóa thread theo (user, thread) để không lẫn user; summary kiểu "Facts + Earlier" có kích thước bị chặn; trích fact theo mệnh đề để xử lý đính chính và nhiễu cùng một câu.
 - **Lưu ý khi tái hiện:** log trong `lab/results/` được chạy trên repo thật sau khi `check_frozen.py` báo OK (39/39); benchmark chạy hai lần cho output giống hệt. Cần ghi commit đã chạy ở mục đầu báo cáo sau khi commit.
